@@ -2,7 +2,7 @@
 
 Weekly coding contests
 
-## List of contests
+## Contests
 
 - 🐪 [The Weekly Challenge](https://theweeklychallenge.org)
 - 👨‍🍳 [CodeChef](https://www.codechef.com/contests)
